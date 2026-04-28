@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505; 
+    background-image: radial-gradient(circle, #1a1a1a 1px, transparent 1px);
+    background-size: 50px 50px; 
+    overflow: hidden; 
+    font-family: 'Arial', sans-serif;
+    color: white;
+}

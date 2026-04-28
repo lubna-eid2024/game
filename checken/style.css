@@ -1,0 +1,53 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505; 
+    background-image: radial-gradient(circle, #1a1a1a 1px, transparent 1px);
+    background-size: 50px 50px; 
+    overflow: hidden; 
+    font-family: 'Arial', sans-serif;
+    color: white;
+}
+
+
+#container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+
+#rocket {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    width: 60px;
+    height: auto;
+    transition: transform 0.1s ease; 
+    z-index: 100;
+    pointer-events: none; 
+}
+
+.checken{
+
+    width: 100px;
+    border-radius: 100px;
+    -webkit-border-radius: 100px;
+    -moz-border-radius: 100px;
+    -ms-border-radius: 100px;
+    -o-border-radius: 100px;
+    padding: 10px;
+    margin: 10px;
+}
+.bullet{
+    width: 5px;
+    height: 20px;
+    background-color: yellow;
+    position: absolute;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
